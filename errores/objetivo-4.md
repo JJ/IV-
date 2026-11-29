@@ -33,3 +33,6 @@ integralmente con IA.
 - **No se puede usar ninguna biblioteca externa**. Esto tendría que haber
   quedado claro desde el objetivo 0.
 - Parece bastante obvio, pero hay que programar la lógica de negocio.
+- En muchos casos o en la mayoría, la IA mete toda la lógica de negocio en los
+  tests. Conviene revisar muy bien esto y modularizar correctamente, entendiendo
+  siempre lo que se está entregando.
