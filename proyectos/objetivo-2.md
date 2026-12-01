@@ -42,4 +42,5 @@
 | <!-- Enlace de jlsanseq -->                                     |         |           |
 | <!-- Enlace de AtlaasSD -->                                     |         |           |
 | <!-- Enlace de fervazquezi -->                                  |         |           |
-| https://github.com/martarzgn/IndicadorAlmendras/pull/6          | v0.2.0  |           |
+| https://github.com/martarzgn/IndicadorAlmendras/pull/6          | v0.2.0  | ✓         |
+
