@@ -23,4 +23,11 @@
 | raulgs24         | jpeiperugr               |
 | MarceloDP023     | Javiride22               |
 | Javiride22       | raulgs24                 |
+| Mariomugu        | SufianEmbark             |
+| santiaguiyo      | Mariomugu                |
+| SufianEmbark     | jjavier2005              |
+| jjavier2005      | danifc23                 |
+| martarzgn        | santiaguiyo              |
+| danifc23         | diego-vigil-sosa         |
+| diego-vigil-sosa | martarzgn                |
 
