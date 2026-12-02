@@ -36,3 +36,9 @@ integralmente con IA.
 - En muchos casos o en la mayoría, la IA mete toda la lógica de negocio en los
   tests. Conviene revisar muy bien esto y modularizar correctamente, entendiendo
   siempre lo que se está entregando.
+- Igual que no se puede trabajar sin entidad, no se puede trabajar sin objetos
+  valor. Una cosa es que los objetos valor no se sepan construir ni validar a si
+  mismos, otra cosa es que sean simples peleles dentro de una entidad que
+  contenga toda su lógica de negocio. Los objetos valor pueden tener lógica de
+  negocio y pueden testearse; únicamente habrá que construirlos a través de la
+  entidad y extraerlos de la misma para poder trabajar con ellos.
