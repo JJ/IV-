@@ -13,7 +13,7 @@
 | https://github.com/MarceloDP023/PokeDamage/pull/24              | v0.3.0  | ✓         |
 | <!-- Enlace de santiaguiyo -->                                  |         |           |
 | <!-- Enlace de SufianEmbark -->                                 |         |           |
-| https://github.com/danifc23/CalidadAireDeporte/pull/17          | v0.3.3  |           |
+| https://github.com/danifc23/CalidadAireDeporte/pull/17          | v0.3.4  |           |
 | https://github.com/raulgs24/EasyTurno/pull/20                   | v0.3.2  | ✓         |
 | https://github.com/jgarmed8/TurnosSupermercado/pull/24          | v0.3.0  | ✓         |
 | <!-- Enlace de G K -->                                          |         |           |
