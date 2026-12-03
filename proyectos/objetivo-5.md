@@ -33,7 +33,7 @@
 | <!-- Enlace de manuusnchz -->       |         |           |
 | <!-- Enlace de Carlitros20 -->      |         |           |
 | <!-- Enlace de Hugopm04 -->         |         |           |
-| https://github.com/LuisPV05/LuisMecanico/pull/49 | v0.5.2  |           |
+| https://github.com/LuisPV05/LuisMecanico/pull/49 | v0.5.4  |           |
 | <!-- Enlace de akqp2104 -->         |         |           |
 | <!-- Enlace de javiride22 -->       |         |           |
 | <!-- Enlace de jimmy08082005 -->    |         |           |
