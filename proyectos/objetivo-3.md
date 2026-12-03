@@ -37,7 +37,7 @@
 | <!-- Enlace de akqp2104 -->                                     |         |           |
 | <!-- Enlace de javiride22 -->                                   |         |           |
 | https://github.com/jimmy08082005/NoSunToday/pull/22             | v0.3.0  | ✓         |
-| <!-- Enlace de martarzgn -->                                    |         |           |
+| https://github.com/martarzgn/IndicadorAlmendras/pull/15         | v0.3.0  |           |
 | <!-- Enlace de Petaka41 -->                                     |         |           |
 | <!-- Enlace de jlsanseq -->                                     |         |           |
 | <!-- Enlace de AtlaasSD -->                                     |         |           |
