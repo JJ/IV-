@@ -4,7 +4,7 @@
 |-----------------------------------------------------------------|---------|-----------|
 | <!-- Enlace de KAlmendras -->                                   |         |           |
 | https://github.com/Alvarooo4/ApiRed/pull/54                     | v0.3.1  | ✓         |
-| <!-- Enlace de AlejandroAnglada -->                             |         |           |
+| https://github.com/AlejandroAnglada/PeriPlanning/pull/21        | v0.3.5  |           |
 | https://github.com/marcocugr/BioVigia/pull/23                   | v0.3.1  | ✓         |
 | <!-- Enlace de jjavier2005 -->                                  |         |           |
 | https://github.com/manucazorla65/AeroPlan/pull/25               | v0.3.1  |           |
