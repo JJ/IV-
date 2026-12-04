@@ -22,7 +22,12 @@ integralmente con IA.
   instalar más adelante.
 
 ## Errores en el código
-
+- Un fichero de 400 líneas no puede considerarse mínimo. Enviar todo lo que os
+  genera la IA sin decidir qué es lo importante no os hace mejores programadores
+  ni crea mejor código, simplemente se está creando *slop* que es imposible de
+  revisar por un ser humano. Si no tienes claro qué es lo que tienes que
+  testear, que es la lógica de negocio, trata de entender primero eso y luego
+  generar tests para eso.
 - En muchos casos, o bien porque os lo he dicho yo, o porque se ha aprobado por
   el trabajo realizado por la otra persona, o porque simplemente no se han
   tenido en cuenta los problemas a la hora de crear el modelo, tendrás que
