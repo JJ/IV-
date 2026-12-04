@@ -26,7 +26,7 @@
 | <!-- Enlace de luciamarmiro -->                                 |         |           |
 | https://github.com/claudiaa2112/EleccionMasterAndalucia/pull/24 | v0.3.0  | ✓         |
 | <!-- Enlace de suliman-mimon -->                                |         |           |
-| <!-- Enlace de angelamoya818 -->                                |         |           |
+| https://github.com/angelamoya818/gestion-contenedores/pull/30   | v0.3.2  |           |
 | https://github.com/Mariomugu/Gestion-de-citas/pull/15           | v0.3.6  |           |
 | https://github.com/manupa16/PaddleSurfTime/pull/24              | v0.3.1  | ✓         |
 | https://github.com/jpeiperugr/Mixamen/pull/23                   | v0.3.0  | ✓         |
