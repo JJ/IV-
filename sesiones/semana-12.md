@@ -1,4 +1,4 @@
-# Semana del 3 de noviembre
+# Semana del 3 de diciembre
 
 ## Objetivos hasta ahora
 
