@@ -28,7 +28,7 @@
 | <!-- Enlace de suliman-mimon -->                                            |         |           |
 | https://github.com/angelamoya818/gestion-contenedores/pull/31               | v0.4.0  |           |
 | <!-- Enlace de Mariomugu -->                                                |         |           |
-| https://github.com/manupa16/PaddleSurfTime/pull/35                          | v0.4.0  |           |
+| https://github.com/manupa16/PaddleSurfTime/pull/35                          | v0.4.0  | ✓         |
 | https://github.com/jpeiperugr/Mixamen/pull/29                               | v0.4.1  |           |
 | https://github.com/manuusnchz/gestor-ciclismo/pull/29                       | v0.4.2  | ✓         |
 | https://github.com/Carlitros20/AutoescuelaAC/pull/40                        | v0.4.0  | ✓         |
