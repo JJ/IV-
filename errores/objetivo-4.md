@@ -24,6 +24,14 @@ integralmente con IA.
   hacer. Muchas de ellas, especialmente las sigeridas por la IA, no lo son.
 
 ## Errores en el código
+
+El problema principal en este apartado es que me encuentro repetidamente
+explicando al estudiante lo que hace su código, cuando no hace lo que debe,
+sigue malas prácticas o simplemente no resuelve el problema. Lo mejor es usar IA
+solo para aspectos puramente sintácticos y con ideas muy claras de lo que debe
+hacer al nivel de función. Un nivel superior puede poner en peligro la
+superación del objetivo, sobre todo si después de tres entregas se comprueba que
+el estudiante no entiende lo que hace el código.
 - Un fichero de 400 líneas no puede considerarse mínimo. Enviar todo lo que os
   genera la IA sin decidir qué es lo importante no os hace mejores programadores
   ni crea mejor código, simplemente se está creando *slop* que es imposible de
