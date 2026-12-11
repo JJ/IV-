@@ -20,6 +20,8 @@ integralmente con IA.
   (e inmutable independientemente de la versión?
 - El coste de instalación es indistinguible dentro de todo lo que se va a
   instalar más adelante.
+- No mirar las herramientas para ver si efectivamente hacen lo que deben
+  hacer. Muchas de ellas, especialmente las sigeridas por la IA, no lo son.
 
 ## Errores en el código
 - Un fichero de 400 líneas no puede considerarse mínimo. Enviar todo lo que os
