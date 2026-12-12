@@ -15,9 +15,11 @@ integralmente con IA.
 
 ## Sobre las bibliotecas de test
 
-- Igual que en el [objetivo 3](objetivo-3.md), no uséis criterios arbitrarios o
-  irrelevantes. Por ejemplo, ¿número de dependencias os parece que es objetivo
-  (e inmutable independientemente de la versión?
+- Igual que en el [objetivo 3](objetivo-3.md), no uséis criterios arbitrarios,
+  que todos cumplan o irrelevantes. Por ejemplo, ¿número de dependencias os
+  parece que es objetivo (e inmutable independientemente de la versión? Son el
+  tipo de criterios que añade la IA, por lo que es conveniente que no se use la
+  IA para nada en este apartado.
 - El coste de instalación es indistinguible dentro de todo lo que se va a
   instalar más adelante.
 - No mirar las herramientas para ver si efectivamente hacen lo que deben
