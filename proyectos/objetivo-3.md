@@ -7,7 +7,7 @@
 | https://github.com/AlejandroAnglada/PeriPlanning/pull/21        | v0.3.5  |           |
 | https://github.com/marcocugr/BioVigia/pull/23                   | v0.3.1  | ✓         |
 | https://github.com/jjavier2005/AlpinismoHoy/pull/20             | v0.3.1  |           |
-| https://github.com/manucazorla65/AeroPlan/pull/25               | v0.3.1  |           |
+| https://github.com/manucazorla65/AeroPlan/pull/25               | v0.3.1  | ✓         |
 | <!-- Enlace de HipyCas -->                                      |         |           |
 | https://github.com/alvarodelcampoo/ListadoErasmus/pull/28       | v0.3.1  | ✓         |
 | https://github.com/MarceloDP023/PokeDamage/pull/24              | v0.3.0  | ✓         |
