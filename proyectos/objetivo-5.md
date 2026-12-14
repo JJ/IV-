@@ -36,7 +36,7 @@
 | https://github.com/LuisPV05/LuisMecanico/pull/49 | v0.5.5  |           |
 | <!-- Enlace de akqp2104 -->         |         |           |
 | <!-- Enlace de javiride22 -->       |         |           |
-| <!-- Enlace de jimmy08082005 -->    |         |           |
+| https://github.com/jimmy08082005/NoSunToday/pull/36    | v0.5.0 |           |
 | <!-- Enlace de martarzgn -->        |         |           |
 | <!-- Enlace de Petaka41 -->         |         |           |
 | <!-- Enlace de jlsanseq -->         |         |           |
