@@ -16,10 +16,13 @@ evaluación. Y más si está generada por IA.
 - Conviene evitar los *AIismos*. Cuando se le pregunta a una IA en español, a
   veces traduce términos en inglés que no se suelen manejar de tal forma en
   español, sino usando el mismo término. Por ejemplo, *lockfile*.
-      - En general, conviene evitar la IA en este objetivo siempre.
+  - En general, conviene evitar la IA en este objetivo siempre.
 
 - Tratad de evitar criterios arbitrarios, como que use no sé qué fichero o no sé
   qué formato. Usad solo criterios objetivos, relevantes y medibles.
+
+- También poner como "criterios" algo que cumplan todos. Por ejemplo, "que
+  trabajen con no sé qué lenguaje".
 
 - Se trata de que se investigue un poco y se busquen diferentes alternativas,
   algunas de las cuales pueden ser emergentes o estar ahora mismo en desarrollo.
