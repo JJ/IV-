@@ -30,7 +30,7 @@
 | <!-- Enlace de Mariomugu -->        |         |           |
 | <!-- Enlace de manupa16 -->         |         |           |
 | <!-- Enlace de jpeiperugr -->       |         |           |
-| https://github.com/manuusnchz/gestor-ciclismo/pull/47  |  v0.6.0  |           |
+| https://github.com/manuusnchz/gestor-ciclismo/pull/47  |  v0.6.1  |           |
 | <!-- Enlace de Carlitros20 -->      |         |           |
 | <!-- Enlace de Hugopm04 -->         |         |           |
 | <!-- Enlace de LuisPV05 -->         |         |           |
