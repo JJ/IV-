@@ -3,7 +3,7 @@
 ## Objetivos hasta ahora
 
 ```text
- 0 🧮: 19%🚧 68%✅ 12%❌ ⇒ 
+  0 🧮: 19%🚧 68%✅ 12%❌ ⇒ 
      🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧
      ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅
      ❌ ❌ ❌ ❌ ❌
@@ -19,20 +19,31 @@
      🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧
      ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅
      ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
- 4 🧮: 26%🚧 17%✅ 56%❌ ⇒ 
-     🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧
+ 4 🧮: 31%🚧 17%✅ 51%❌ ⇒ 
+     🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧
      ✅ ✅ ✅ ✅ ✅ ✅ ✅
-     ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
- 5 🧮:  9%🚧  9%✅ 80%❌ ⇒ 
-     🚧 🚧 🚧 🚧
+     ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
+ 5 🧮: 12%🚧  9%✅ 78%❌ ⇒ 
+     🚧 🚧 🚧 🚧 🚧
      ✅ ✅ ✅ ✅
-     ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
+     ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
+ 6 🧮:  2%🚧  0%✅ 97%❌ ⇒ 
+     🚧
+     
+     ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌
 
 ```
 
 ## Próximas entregas
 
+Convocatoria extraordinaria:
+- Superación del objetivo 3 *día 22 de diciembre*
+- Entrega del objetivo 4 hoy
 - Superación del objetivo 4 en la convocatoria extraordinaria en 4 semanas.
+
+Convocatoria ordinaria:
+- Entrega del objetivo 5 hoy
+- Superación del objetivo 4 *día 22 de diciembre*
 
 El resto se rige por el principio de que tendrán que estar superados 48 horas
 antes de la prueba correspondiente.
