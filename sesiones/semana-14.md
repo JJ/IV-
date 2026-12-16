@@ -1,4 +1,4 @@
-# Semana del 17 de diciembre; penúltima semana
+# Semana del 17 de diciembre; última semana
 
 ## Objetivos hasta ahora
 
@@ -69,4 +69,4 @@ Lo dedicaremos al proyecto individual.
 
 ## Otras sesiones
 
-[Semana anterior](semana-12.md) y [siguiente](semana-14.md)
+[Semana anterior](semana-13.md)
