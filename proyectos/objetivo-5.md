@@ -10,7 +10,7 @@
 | <!-- Enlace de manucazorla65 -->                                |         |           |
 | <!-- Enlace de HipyCas -->                                      |         |           |
 | https://github.com/alvarodelcampoo/ListadoErasmus/pull/61       | v0.5.1  |           |
-| <!-- Enlace de marcelodp -->                                    |         |           |
+| https://github.com/MarceloDP023/PokeDamage/pull/39              | v0.5.0  |            |
 | <!-- Enlace de santiaguiyo -->                                  |         |           |
 | <!-- Enlace de SufianEmbark -->                                 |         |           |
 | <!-- Enlace de danifc23 -->                                     |         |           |
