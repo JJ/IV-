@@ -35,7 +35,7 @@
 | https://github.com/Hugopm04/FoodMatcher/pull/61 <!-- Enlace de Hugopm04 --> | v0.4.0  |           |
 | https://github.com/LuisPV05/LuisMecanico/pull/39                            | v0.4.0  |           |
 | <!-- Enlace de akqp2104 -->                                                 |         |           |
-| <!-- Enlace de javiride22 -->                                               |         |           |
+| https://github.com/Javiride22/OptimaBuild/pull/38                           | v0.4.1  |           |
 | https://github.com/jimmy08082005/NoSunToday/pull/31                         | v0.4.0  | ✓         |
 | https://github.com/martarzgn/IndicadorAlmendras/pull/20                     | v0.4.1  |           |
 | <!-- Enlace de Petaka41 -->                                                 |         |           |
