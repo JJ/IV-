@@ -3,7 +3,7 @@
 | URL                                                             | Versión | Alcanzado |
 |-----------------------------------------------------------------|---------|-----------|
 | <!-- Enlace de KAlmendras -->                                   |         |           |
-| <!-- Enlace de Alvarooo4 -->                                    |         |           |
+| https://github.com/Alvarooo4/ApiRed/pull/62                     | v0.5.0  |           |
 | <!-- Enlace de AlejandroAnglada -->                             |         |           |
 | https://github.com/marcocugr/BioVigia/pull/79                   | v0.5.2  | ✓         |
 | <!-- Enlace de jjavier2005 -->                                  |         |           |
