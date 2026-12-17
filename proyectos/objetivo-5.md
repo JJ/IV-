@@ -29,7 +29,7 @@
 | <!-- Enlace de angelamoya818 -->                                |         |           |
 | <!-- Enlace de Mariomugu -->                                    |         |           |
 | https://github.com/manupa16/PaddleSurfTime/pull/47              | v0.5.1  | ✓         |
-| <!-- Enlace de jpeiperugr -->                                   |         |           |
+| https://github.com/jpeiperugr/Mixamen/pull/33                   | v0.5.0  |           |
 | https://github.com/manuusnchz/gestor-ciclismo/pull/41           | v0.5.0  | ✓         |
 | https://github.com/Carlitros20/AutoescuelaAC/pull/58            | v0.5.0  | ✓         |
 | <!-- Enlace de Hugopm04 -->                                     |         |           |
