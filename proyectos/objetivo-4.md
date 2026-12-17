@@ -7,7 +7,7 @@
 | https://github.com/AlejandroAnglada/PeriPlanning/pull/27                    | v0.4.2  |           |
 | https://github.com/marcocugr/BioVigia/pull/53                               | v0.4.2  | ✓         |
 | <!-- Enlace de jjavier2005 -->                                              |         |           |
-| <!-- Enlace de manucazorla65 -->                                            |         |           |
+| https://github.com/manucazorla65/AeroPlan/pull/27                           | v0.4.0  |           |
 | <!-- Enlace de HipyCas -->                                                  |         |           |
 | https://github.com/alvarodelcampoo/ListadoErasmus/pull/30                   | v0.4.0  | ✓         |
 | https://github.com/MarceloDP023/PokeDamage/pull/30                          | v0.4.0  | ✓         |
