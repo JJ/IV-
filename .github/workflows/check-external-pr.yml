@@ -1,0 +1,88 @@
+name: "Comprobar estado de Pull Request externo"
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr_url:
+        description: "URL del Pull Request externo (ej. https://github.com/Javiride22/OptimaBuild/pull/38)"
+        required: true
+        type: string
+  workflow_call:
+    inputs:
+      owner:
+        description: "Propietario del repositorio del PR"
+        required: false
+        type: string
+      repo:
+        description: "Nombre del repositorio del PR"
+        required: false
+        type: string
+      pull_number:
+        description: "Número del Pull Request"
+        required: false
+        type: number
+      pr_url:
+        description: "URL alternativa del Pull Request externo"
+        required: false
+        type: string
+    outputs:
+      passed:
+        description: "Indica si todas las comprobaciones pasaron (true/false)"
+        value: ${{ jobs.check-external-pr.outputs.passed }}
+      mergeable:
+        description: "Estado mergeable reportado por GitHub"
+        value: ${{ jobs.check-external-pr.outputs.mergeable }}
+      unresolved_threads:
+        description: "Número de hilos de revisión sin resolver"
+        value: ${{ jobs.check-external-pr.outputs.unresolved_threads }}
+      resolved_not_outdated_threads:
+        description: "Número de hilos resueltos sin haber cambiado la línea"
+        value: ${{ jobs.check-external-pr.outputs.resolved_not_outdated_threads }}
+      approvals:
+        description: "Número de aprobaciones vigentes"
+        value: ${{ jobs.check-external-pr.outputs.approvals }}
+      changes_requested:
+        description: "Número de peticiones de cambios pendientes (excluyendo JJ)"
+        value: ${{ jobs.check-external-pr.outputs.changes_requested }}
+      has_reviewers:
+        description: "Indica si existen revisores asignados o revisiones enviadas"
+        value: ${{ jobs.check-external-pr.outputs.has_reviewers }}
+
+permissions:
+  contents: read
+
+jobs:
+  check-external-pr:
+    runs-on: ubuntu-latest
+    outputs:
+      passed: ${{ steps.check.outputs.passed }}
+      mergeable: ${{ steps.check.outputs.mergeable }}
+      unresolved_threads: ${{ steps.check.outputs.unresolved_threads }}
+      resolved_not_outdated_threads: ${{ steps.check.outputs.resolved_not_outdated_threads }}
+      approvals: ${{ steps.check.outputs.approvals }}
+      changes_requested: ${{ steps.check.outputs.changes_requested }}
+      has_reviewers: ${{ steps.check.outputs.has_reviewers }}
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v7
+
+      - name: Comprobar comentarios, mergeabilidad y revisiones del PR externo
+        id: check
+        uses: actions/github-script@v9
+        env:
+          PR_URL: ${{ inputs.pr_url }}
+          PR_OWNER: ${{ inputs.owner }}
+          PR_REPO: ${{ inputs.repo }}
+          PR_NUMBER: ${{ inputs.pull_number }}
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const { checkExternalPr } = require('./lib/check-external-pr.js')
+            await checkExternalPr({
+              github,
+              core,
+              prUrl: process.env.PR_URL,
+              owner: process.env.PR_OWNER,
+              repo: process.env.PR_REPO,
+              pullNumber: process.env.PR_NUMBER
+            })
