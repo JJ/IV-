@@ -27,7 +27,7 @@
 | https://github.com/claudiaa2112/EleccionMasterAndalucia/pull/39             | v0.4.1  | ✓         |
 | <!-- Enlace de suliman-mimon -->                                            |         |           |
 | https://github.com/angelamoya818/gestion-contenedores/pull/31               | v0.4.0  |           |
-| https://github.com/Mariomugu/Gestion-de-citas/pull/31                       | v0.4.0  |           |
+| https://github.com/Mariomugu/Gestion-de-citas/pull/31                       | v0.4.1  |           |
 | https://github.com/manupa16/PaddleSurfTime/pull/35                          | v0.4.0  | ✓         |
 | https://github.com/jpeiperugr/Mixamen/pull/29                               | v0.4.1  |           |
 | https://github.com/manuusnchz/gestor-ciclismo/pull/29                       | v0.4.2  | ✓         |
