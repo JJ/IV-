@@ -28,7 +28,7 @@
 | <!-- Enlace de suliman-mimon -->    |         |           |
 | <!-- Enlace de angelamoya818 -->    |         |           |
 | <!-- Enlace de Mariomugu -->        |         |           |
-| <!-- Enlace de manupa16 -->         |         |           |
+| https://github.com/manupa16/PaddleSurfTime/pull/67 | v0.6.0  |           |
 | <!-- Enlace de jpeiperugr -->       |         |           |
 | https://github.com/manuusnchz/gestor-ciclismo/pull/47  |  v0.6.1  |           |
 | <!-- Enlace de Carlitros20 -->      |         |           |
