@@ -14,7 +14,7 @@
 | <!-- Enlace de santiaguiyo -->                                  |         |           |
 | <!-- Enlace de SufianEmbark -->                                 |         |           |
 | <!-- Enlace de danifc23 -->                                     |         |           |
-| <!-- Enlace de raulgs24 -->                                     |         |           |
+| https://github.com/raulgs24/EasyTurno/pull/38                   | v0.5.0  |           |
 | https://github.com/jgarmed8/TurnosSupermercado/pull/41          | v0.5.0  |           |
 | <!-- Enlace de G K -->                                          |         |           |
 | <!-- Enlace de Gom01 -->                                        |         |           |
