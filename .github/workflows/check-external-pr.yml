@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       pr_url:
-        description: "URL del Pull Request externo (ej. https://github.com/Javiride22/OptimaBuild/pull/38)"
+        description: "URL del Pull Request externo. Cuando pase, poned un enlace al test en la petición de revisión."
         required: true
         type: string
   workflow_call:
