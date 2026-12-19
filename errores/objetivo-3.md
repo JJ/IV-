@@ -5,6 +5,10 @@
 En este objetivo es especialmente pernicioso usar IA. Habitualmente resulta en
 una pérdida de tiempo y posible no superación del mismo. Por favor, evitarlo.
 
+Por otro lado, como en todos los objetivos, cuando se hace un comentario en una
+línea conviene comprobar si se cumple el mismo error en otros lugares y
+cambiarlo también para así evitar revisiones adicionales.
+
 ## Común a todos los objetivos
 
 Los PRs están para que los lea la gente, el equipo o el profesor. Por favor,
@@ -42,3 +46,8 @@ evaluación. Y más si está generada por IA.
 
 - En todo caso, no se debe usar un shell de root *nunca*. Para eso esá `sudo`
   que es más seguro al caducar el login al cabo de cierto tiempo.
+
+- Si se pide evitar información irrelevante para la corrección del objetivo, hay
+  que quitar *toda* la información irrelevante que haya, es decir, revisar lo
+  enviado para quitar todo lo que no lo sea, no las dos o tres frases o párrafos
+  que se hayan marcado.
