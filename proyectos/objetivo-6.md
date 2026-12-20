@@ -31,7 +31,7 @@
 | https://github.com/manupa16/PaddleSurfTime/pull/67 | v0.6.1  |           |
 | <!-- Enlace de jpeiperugr -->       |         |           |
 | https://github.com/manuusnchz/gestor-ciclismo/pull/47  |  v0.6.1  |           |
-| <!-- Enlace de Carlitros20 -->      |         |           |
+| https://github.com/Carlitros20/AutoescuelaAC/pull/67 | v0.6.0 |           |
 | <!-- Enlace de Hugopm04 -->         |         |           |
 | <!-- Enlace de LuisPV05 -->         |         |           |
 | <!-- Enlace de akqp2104 -->         |         |           |
