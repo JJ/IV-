@@ -64,8 +64,6 @@ jobs:
           repository: JJ/IV-
           ref: master
           path: checker
-      - name: Checkout del repositorio
-        uses: actions/checkout@v7
 
       - name: Comprobar comentarios, mergeabilidad y revisiones del PR externo
         id: check
