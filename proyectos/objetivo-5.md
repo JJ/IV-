@@ -17,7 +17,7 @@
 | https://github.com/raulgs24/EasyTurno/pull/38                   | v0.5.0  |           |
 | https://github.com/jgarmed8/TurnosSupermercado/pull/41          | v0.5.0  |           |
 | <!-- Enlace de G K -->                                          |         |           |
-| https://github.com/Gom01/IV_Cursos_deportes/pull/45             | v0.5.0  |           |
+| https://github.com/Gom01/IV_Cursos_deportes/pull/45             | v0.5.1  |           |
 | https://github.com/Kevings7/OptiBalsa/pull/30                   | v0.5.0  |           |
 | https://github.com/aaiterih/analizador-optativas/pull/40        | v0.5.0  |           |
 | <!-- Enlace de sergiioolopeez -->                               |         |           |
