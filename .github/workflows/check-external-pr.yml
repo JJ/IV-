@@ -1,12 +1,6 @@
 name: "Comprobar estado de Pull Request externo"
 
 on:
-  workflow_dispatch:
-    inputs:
-      pr_url:
-        description: "URL del Pull Request externo. Cuando pase, poned un enlace al test en la petición de revisión."
-        required: true
-        type: string
   workflow_call:
     inputs:
       owner:
@@ -50,6 +44,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   check-external-pr:
@@ -65,6 +60,12 @@ jobs:
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v7
+        with:
+          repository: JJ/IV-
+          ref: master
+          path: checker
+      - name: Checkout del repositorio
+        uses: actions/checkout@v7
 
       - name: Comprobar comentarios, mergeabilidad y revisiones del PR externo
         id: check
@@ -77,7 +78,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
-            const { checkExternalPr } = require('./lib/check-external-pr.js')
+            const { checkExternalPr } = require('./checker/lib/check-external-pr.js')
             await checkExternalPr({
               github,
               core,
