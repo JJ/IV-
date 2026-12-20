@@ -1,0 +1,17 @@
+name: Comprobar solicitud de revisión
+
+on:
+  pull_request_target:
+    types: [review_requested]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check:
+    uses: JJ/IV-/.github/workflows/check-external-pr.yml@master
+    with:
+      owner: ${{ github.repository_owner }}
+      repo: ${{ github.event.repository.name }}
+      pull_number: ${{ github.event.pull_request.number }}
