@@ -19,7 +19,7 @@
 | <!-- Enlace de G K -->                                                      |         |           |
 | https://github.com/Gom01/IV_Cursos_deportes/pull/40                         | v0.4.1  |           |
 | https://github.com/Kevings7/OptiBalsa/pull/25                               | v0.4.0  |           |
-| https://github.com/aaiterih/analizador-optativas/pull/30                    | v0.4.0  |           |
+| https://github.com/aaiterih/analizador-optativas/pull/30                    | v0.4.0  | ✓         |
 | <!-- Enlace de sergiioolopeez -->                                           |         |           |
 | <!-- Enlace de alozanoa -->                                                 |         |           |
 | <!-- Enlace de KermitLaLacra -->                                            |         |           |
