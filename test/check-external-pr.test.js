@@ -470,3 +470,12 @@ test('analyzeThreads keeps mixed bot+human threads and analyzeReviews handles DI
   assert.equal(reviewAnalysis.approvals.length, 0);
   assert.equal(reviewAnalysis.hasAnyReviewers, true);
 });
+
+test('analyzeThreads flags resolved threads marked outdated whose line has only moved (#212)', () => {
+  const comments = { nodes: [{ author: { login: 'revisor1', __typename: 'User' } }] };
+  const { resolvedNotOutdatedThreads } = analyzeThreads([
+    { id: 'moved', isResolved: true, isOutdated: true, path: 'a.md', line: 7, originalLine: 13, comments },
+    { id: 'changed', isResolved: true, isOutdated: true, path: 'a.md', line: null, originalLine: 27, comments }
+  ]);
+  assert.deepEqual(resolvedNotOutdatedThreads.map((t) => t.id), ['moved']);
+});
