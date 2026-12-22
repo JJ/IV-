@@ -42,4 +42,4 @@
 | <!-- Enlace de jlsanseq -->                                     |         |           |
 | <!-- Enlace de AtlaasSD -->                                     |         |           |
 | <!-- Enlace de fervazquezi -->                                  |         |           |
-| https://github.com/diego-vigil-sosa/ACAA-SICUE/pull/15          | v0.3.0  |           |
+| https://github.com/diego-vigil-sosa/ACAA-SICUE/pull/15          | v0.3.0  | ✓         |
