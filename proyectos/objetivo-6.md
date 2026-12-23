@@ -17,7 +17,7 @@
 | <!-- Enlace de raulgs24 -->         |         |           |
 | <!-- Enlace de jgarmed8 -->         |         |           |
 | <!-- Enlace de G K -->              |         |           |
-| <!-- Enlace de Gom01 -->            |         |           |
+| https://github.com/Gom01/IV_Cursos_deportes/pull/49        | v0.6.0 |           |
 | <!-- Enlace de Kevings7 -->         |         |           |
 | <!-- Enlace de aaiterih -->         |         |           |
 | <!-- Enlace de sergiioolopeez -->   |         |           |
