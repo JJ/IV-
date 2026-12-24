@@ -479,3 +479,19 @@ test('analyzeThreads flags resolved threads marked outdated whose line has only 
   ]);
   assert.deepEqual(resolvedNotOutdatedThreads.map((t) => t.id), ['moved']);
 });
+
+test('analyzeThreads accepts resolved file-level comments once outdated (file removed from the PR)', () => {
+  const thread = {
+    isResolved: true,
+    path: '.github/workflows/a.yml',
+    line: 1,
+    originalLine: 1,
+    subjectType: 'FILE',
+    comments: { nodes: [{ author: { login: 'revisor1', __typename: 'User' } }] }
+  };
+  const { resolvedNotOutdatedThreads } = analyzeThreads([
+    { ...thread, id: 'removed', isOutdated: true },
+    { ...thread, id: 'untouched', isOutdated: false }
+  ]);
+  assert.deepEqual(resolvedNotOutdatedThreads.map((t) => t.id), ['untouched']);
+});
