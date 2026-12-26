@@ -2,7 +2,7 @@
 
 > [Errores de hace dos cursos](objetivo-5-24-25.md)
 
-- NO hace falta incluir las razones por las que no has considerado una imagen
+- No hace falta incluir las razones por las que no has considerado una imagen
   base u otra. Simplemente poner claramente los criterios e indicar todas las
   que los cumplan.
 
