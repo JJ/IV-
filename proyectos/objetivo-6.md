@@ -9,7 +9,7 @@
 | <!-- Enlace de jjavier2005 -->      |         |           |
 | <!-- Enlace de manucazorla65 -->    |         |           |
 | <!-- Enlace de HipyCas -->          |         |           |
-| https://github.com/alvarodelcampoo/ListadoErasmus/pull/64  | v0.6.0 |           |
+| https://github.com/alvarodelcampoo/ListadoErasmus/pull/64  | v0.6.1 |           |
 | <!-- Enlace de marcelodp -->        |         |           |
 | <!-- Enlace de santiaguiyo -->      |         |           |
 | <!-- Enlace de SufianEmbark -->     |         |           |
