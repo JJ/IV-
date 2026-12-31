@@ -12,3 +12,10 @@
 - El usuario tiene que ser un usuario privilegiado *que no sea el 1001*, que es
   un usuario genérico no documentado que se usa en GitHub (pero que podría ser
   cualquier otro o cambiar de uno a otro)
+
+- En general, si se ven configuraciones extrañas o simplemente erróneas se
+  considerará evidencia de que no se ha revisado lo que ha entregado la IA.
+  - Si no entiendes algo de lo que estás entregando, entregarlo y que el
+    profesor lo explique no es nunca la solución. Trata de averiguar qué es lo
+    que estás haciendo y qué problema resuelve, y evidencia tu comprensión del
+    punto usando los mensajes de commit.
