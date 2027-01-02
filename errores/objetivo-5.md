@@ -19,3 +19,6 @@
     profesor lo explique no es nunca la solución. Trata de averiguar qué es lo
     que estás haciendo y qué problema resuelve, y evidencia tu comprensión del
     punto usando los mensajes de commit.
+
+- Dentro de la imagen deben quedar solo los ficheros que sean necesarios para
+  hacer los tests..
