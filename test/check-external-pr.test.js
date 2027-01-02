@@ -495,3 +495,37 @@ test('analyzeThreads accepts resolved file-level comments once outdated (file re
   ]);
   assert.deepEqual(resolvedNotOutdatedThreads.map((t) => t.id), ['untouched']);
 });
+
+test('checkExternalPr accepts resolved line comments on files no longer changed by the PR', async () => {
+  const thread = (path) => ({
+    isResolved: true,
+    isOutdated: true,
+    path,
+    line: 1,
+    originalLine: 1,
+    subjectType: 'LINE',
+    comments: { nodes: [{ author: { login: 'JJ', __typename: 'User' } }] }
+  });
+  const github = makeGithub((query, variables) => ({
+    repository: {
+      pullRequest: variables.cursor
+        ? { files: { pageInfo: { hasNextPage: false, endCursor: null }, nodes: [{ path: 'b.md' }] } }
+        : makePullRequest({
+            files: { pageInfo: { hasNextPage: true, endCursor: 'c1' }, nodes: [{ path: 'a.md' }] },
+            reviewThreads: {
+              pageInfo: { hasNextPage: false, endCursor: null },
+              nodes: [thread('moved-to-base.yml'), thread('a.md'), thread('b.md')]
+            }
+          })
+    }
+  }));
+
+  const { threadAnalysis } = await checkExternalPr({
+    github,
+    core: makeCore(),
+    prUrl: 'https://github.com/Javiride22/OptimaBuild/pull/38',
+    sleep: async () => {}
+  });
+
+  assert.deepEqual(threadAnalysis.resolvedNotOutdatedThreads.map((t) => t.path), ['a.md', 'b.md']);
+});
